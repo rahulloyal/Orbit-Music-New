@@ -91,3 +91,22 @@ This repository serves as a **public showcase** of the Orbit Music application. 
 ## 🚀 Getting Started
 
 Check out the [Releases](../../releases) tab to download the latest APK and enjoy Orbit Music on your Android device!
+
+<!-- GREENPULSE:START -->
+### Project Pulse
+Orbit Music is a lightweight YouTube Music client focused on clean code and reliable playback.  
+- Simple CLI for searching, queuing, and streaming tracks.  
+- Modular architecture with typed interfaces for easy maintenance.  
+- Configurable via a single `config.yaml`.  
+
+**Installation**  
+```bash
+git clone https://github.com/rahulloyal/Orbit-Music-New.git
+cd Orbit-Music-New && pip install -r requirements.txt
+```  
+
+**Usage**  
+`python orbit.py --search "artist"`  
+
+*Generated on 2026-12-31*
+<!-- GREENPULSE:END -->
